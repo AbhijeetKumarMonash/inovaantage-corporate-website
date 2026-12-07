@@ -1,0 +1,213 @@
+/* ─────────────────────────────────────────────────────────────
+   Design refresh — typography + visual treatment from the
+   reference video. Loaded last; scoped under .app-root so it
+   wins over legacy rules without touching them.
+   Type: Space Grotesk (display) · Inter (body) · JetBrains Mono (labels)
+   ───────────────────────────────────────────────────────────── */
+:root {
+  --rf-orange: #F26A0A; --rf-orange-2: #F58A1F; --rf-red: #F04E0F;
+  --rf-ink: #0B1220; --rf-body: #475569; --rf-line: #E6E9F0; --rf-bg: #F9F9FC;
+  --rf-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --rf-sans: 'Inter', system-ui, sans-serif;
+  --rf-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--rf-sans) !important; background: var(--rf-bg); -webkit-font-smoothing: antialiased; }
+.app-root main { font-family: var(--rf-sans); color: var(--rf-ink); }
+
+/* Headings */
+.app-root .hero-title,
+.app-root .section-title,
+.app-root .page-hero-title,
+.app-root .subpage-section-title,
+.app-root .industry-title,
+.app-root .product-name,
+.app-root .ws-title,
+.app-root .card-title,
+.app-root .cvs-title {
+  font-family: var(--rf-display) !important; font-weight: 700 !important;
+  letter-spacing: -0.028em !important; color: var(--rf-ink);
+}
+.app-root .hero-title { font-size: clamp(2.5rem, 5vw, 4rem) !important; line-height: 1.06 !important; }
+.app-root .hero-title .highlight {
+  font-style: italic; background: none !important; -webkit-text-fill-color: var(--rf-orange) !important;
+  color: var(--rf-orange) !important; font-weight: 700;
+}
+.app-root .section-title { font-size: clamp(1.9rem, 3.4vw, 2.75rem) !important; line-height: 1.12 !important; }
+.app-root .section-title span {
+  background: none !important; -webkit-text-fill-color: var(--rf-orange) !important; color: var(--rf-orange) !important;
+}
+.app-root h3.section-title { font-size: clamp(1.6rem, 2.6vw, 2.2rem) !important; }
+
+/* Body copy */
+.app-root .hero-desc, .app-root .section-subtitle,
+.app-root .industry-desc, .app-root .product-desc, .app-root .card-text, .app-root .ws-desc {
+  font-family: var(--rf-sans); color: var(--rf-body) !important;
+}
+.app-root .hero-desc { font-size: 1.08rem; line-height: 1.75; max-width: 54ch; }
+.app-root .section-subtitle { font-size: 1.05rem; line-height: 1.75; max-width: 56ch; }
+
+/* Mono tag pills */
+.app-root .section-tag, .app-root .hero-tag {
+  display: inline-flex !important; align-items: center; gap: 8px;
+  font: 500 11px/1 var(--rf-mono) !important; letter-spacing: .07em !important; text-transform: uppercase;
+  color: var(--rf-orange) !important; background: #FFF1E8 !important;
+  border: 1px solid rgba(242,106,10,.22) !important; padding: 7px 14px !important; border-radius: 999px !important;
+}
+.app-root .hero-tag i { display: none; }
+.app-root .hero-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--rf-orange); }
+
+/* Buttons */
+.app-root .btn-primary, .app-root .btn-outline {
+  font-family: var(--rf-sans) !important; font-weight: 600 !important; font-size: 15px !important;
+  border-radius: 999px !important; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, color .2s ease !important;
+}
+.app-root .btn-primary { background: linear-gradient(135deg, var(--rf-red), var(--rf-orange-2)) !important; color: #fff !important; border: 0 !important; box-shadow: 0 10px 26px rgba(240,78,15,.28) !important; }
+.app-root .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(240,78,15,.36) !important; }
+.app-root .btn-outline { background: #fff !important; color: var(--rf-ink) !important; border: 1px solid rgba(242,106,10,.4) !important; }
+.app-root .btn-outline:hover { transform: translateY(-2px); border-color: var(--rf-orange) !important; color: var(--rf-orange) !important; }
+
+/* Hero: clean surface, soft glow (waves/grid layers removed), stats as one card */
+.app-root .hero { background: var(--rf-bg) !important; }
+.app-root .hero .hero-overlay, .app-root .hero .hero-bg-grid { display: none !important; }
+.app-root .hero .hero-bg-glow, .app-root .hero .hero-bg-glow-2 { opacity: .55; }
+.app-root .hero-stats {
+  display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; flex-direction: row !important; gap: 8px; width: 100% !important; max-width: 520px;
+  background: #fff; border: 1px solid var(--rf-line); border-radius: 20px; padding: 20px 12px;
+  box-shadow: 0 20px 50px rgba(15,23,42,.07);
+}
+.app-root .hero-stats .stat { text-align: center; display: flex; flex-direction: column; gap: 6px; }
+.app-root .hero-stats .stat-num { font-family: var(--rf-display) !important; font-weight: 700 !important; font-size: 1.9rem !important; letter-spacing: -.03em; color: var(--rf-orange) !important; }
+.app-root .hero-stats .stat-label { font: 500 11px/1.2 var(--rf-mono) !important; letter-spacing: .06em; text-transform: uppercase; color: #64748B !important; }
+.app-root .hero-main-card { border-radius: 24px !important; border: 1px solid var(--rf-line) !important; box-shadow: 0 30px 70px rgba(15,23,42,.10) !important; }
+.app-root .hero-floating-badge { border-radius: 14px !important; border: 1px solid var(--rf-line) !important; box-shadow: 0 12px 30px rgba(15,23,42,.10) !important; }
+.app-root .hmc-title, .app-root .hmc-metric-val { font-family: var(--rf-display); letter-spacing: -.02em; }
+
+/* Cards */
+.app-root .card, .app-root .product-card, .app-root .testimonial-card,
+.app-root .contact-office-card, .app-root .workflow-step {
+  border-radius: 20px !important; border-color: var(--rf-line) !important;
+  box-shadow: 0 10px 30px rgba(15,23,42,.05) !important;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease !important;
+}
+.app-root .card:hover, .app-root .product-card:hover, .app-root .testimonial-card:hover {
+  transform: translateY(-4px); border-color: rgba(242,106,10,.45) !important; box-shadow: 0 22px 46px rgba(242,106,10,.13) !important;
+}
+.app-root .card-icon { border-radius: 14px !important; }
+
+/* Workflow steps: connected circles, fill on hover */
+.app-root .ws-circle { background: #fff !important; border: 2px solid var(--rf-orange) !important; color: var(--rf-orange) !important; transition: background .3s ease, color .3s ease, transform .3s ease, box-shadow .3s ease !important; }
+.app-root .workflow-step:hover .ws-circle { background: var(--rf-orange) !important; color: #fff !important; transform: translateY(-4px) scale(1.05); box-shadow: 0 14px 30px rgba(242,106,10,.34); }
+.app-root .workflow-step:hover .ws-circle * { color: #fff !important; }
+.app-root .workflow-step { box-shadow: none !important; background: transparent !important; border: 0 !important; }
+.app-root .workflow-step:hover { transform: none; box-shadow: none !important; }
+
+/* Industry tabs → pills */
+.app-root .industry-tab {
+  font-family: var(--rf-sans) !important; font-weight: 600 !important; border-radius: 999px !important;
+  background: #fff !important; border: 1px solid var(--rf-line) !important; color: #1E293B !important;
+  transition: background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease !important;
+}
+.app-root .industry-tab:hover { border-color: var(--rf-orange) !important; color: var(--rf-orange) !important; }
+.app-root .industry-tab.active {
+  background: linear-gradient(135deg, var(--rf-red), var(--rf-orange-2)) !important; color: #fff !important;
+  border-color: transparent !important; box-shadow: 0 8px 20px rgba(240,78,15,.28);
+}
+
+/* Reveal on scroll (added by HomePage hook) */
+.app-root .rf-rv { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+.app-root .rf-rv.rf-in { opacity: 1; transform: none; }
+
+@media (max-width: 720px) {
+  .app-root .hero-stats { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; padding: 16px 6px; margin-left: auto; margin-right: auto; }
+  .app-root .hero-stats .stat-num { font-size: 1.45rem !important; }
+  .app-root .hero-stats .stat-label { font-size: 9.5px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .app-root .rf-rv { opacity: 1; transform: none; transition: none; }
+}
+
+/* Challenge vs Solution cards — light treatment from the reference
+   (was dark card; my heading colour made its title unreadable) */
+.app-root .cvs-parent { height: auto; min-height: 330px; }
+.app-root .cvs-card {
+  background: #fff !important; border: 1px solid var(--rf-line); border-radius: 24px !important;
+  box-shadow: 0 10px 30px rgba(15,23,42,.06) !important; min-height: 330px; display: flex; flex-direction: column; overflow: hidden;
+}
+.app-root .cvs-parent:hover .cvs-card { transform: translateY(-4px) !important; border-color: rgba(242,106,10,.45); box-shadow: 0 22px 46px rgba(242,106,10,.14) !important; }
+.app-root .cvs-glass { display: none !important; }
+.app-root .cvs-logo { transform: none !important; right: 18px; top: 18px; }
+.app-root .cvs-circle { display: none !important; }
+.app-root .cvs-circle.cvs-c5 { display: grid !important; place-items: center; position: static !important; width: 40px !important; height: 40px !important; border-radius: 50%; background: #F3F5F9 !important; border: 1px solid var(--rf-line) !important; box-shadow: none !important; }
+.app-root .cvs-icon-inner { color: #475569 !important; }
+.app-root .cvs-header { transform: none !important; padding: 26px 24px 0 !important; }
+.app-root .cvs-badge { font: 500 10px/1 var(--rf-mono) !important; letter-spacing: .07em !important; color: var(--rf-orange) !important; background: #FFF1E8; border: 1px solid rgba(242,106,10,.22); padding: 6px 10px; border-radius: 6px; margin-bottom: 16px !important; }
+.app-root .cvs-title { font-family: var(--rf-display) !important; font-size: 1.5rem !important; font-weight: 700 !important; letter-spacing: -.02em; color: var(--rf-ink) !important; line-height: 1.15 !important; }
+.app-root .cvs-bottom { position: static !important; transform: none !important; margin-top: auto; padding: 20px 20px 22px; }
+.app-root .cvs-parent:hover .cvs-card .cvs-block { transform: none !important; box-shadow: none !important; }
+.app-root .cvs-block { border-radius: 12px !important; }
+.app-root .cvs-block.challenge { background: #F8F9FC !important; border: 1px solid var(--rf-line) !important; }
+.app-root .cvs-block.solution { background: #FFF6EF !important; border: 1px solid rgba(242,106,10,.35) !important; }
+.app-root .cvs-blabel { font-family: var(--rf-mono) !important; }
+.app-root .cvs-block.challenge .cvs-blabel { color: #BE185D !important; }
+.app-root .cvs-block.solution .cvs-blabel { color: var(--rf-orange) !important; }
+.app-root .cvs-btext { font-family: var(--rf-sans) !important; font-size: 12.5px !important; color: #334155 !important; }
+.app-root .cvs-block.solution .cvs-btext { color: #1E293B !important; font-weight: 500; }
+
+/* Industries preview panel: orange icon tile instead of a bare black glyph */
+.app-root .industry-visual-icon { color: var(--rf-orange) !important; }
+
+/* ─────────────────────────────────────────────────────────────
+   SEO / performance pass
+   ───────────────────────────────────────────────────────────── */
+
+/* CTA buttons are now real <a href> links: keep them looking identical */
+.app-root a.btn-primary, .app-root a.btn-outline { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
+.app-root a.btn-primary:hover, .app-root a.btn-outline:hover { text-decoration: none; }
+@media (max-width: 720px) {
+  .app-root .hero-actions a { width: 100% !important; justify-content: center !important; text-align: center !important; }
+}
+.og a.og-btn { text-decoration: none; }
+
+/* FAQ accordion (native <details>) — same language as the rest of the refresh */
+.faq-sec { background: var(--rf-bg); padding: 96px 0; border-top: 1px solid var(--rf-line); }
+.faq-wrap { max-width: 920px; margin: 0 auto; padding: 0 28px; }
+.faq-tag {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+  font: 500 11px/1 var(--rf-mono); letter-spacing: .07em; text-transform: uppercase;
+  color: var(--rf-orange); background: #FFF1E8; border: 1px solid rgba(242,106,10,.22);
+}
+.faq-tag i { width: 6px; height: 6px; border-radius: 50%; background: var(--rf-orange); }
+.faq-title { font-family: var(--rf-display); font-weight: 700; letter-spacing: -.028em; color: var(--rf-ink); font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.15; margin: 18px 0 32px; }
+.faq-title em { font-style: italic; color: var(--rf-orange); }
+.faq-list { display: flex; flex-direction: column; gap: 12px; }
+.faq-item { background: #fff; border: 1px solid var(--rf-line); border-radius: 16px; box-shadow: 0 4px 14px rgba(15,23,42,.04); transition: border-color .25s ease, box-shadow .25s ease; }
+.faq-item:hover { border-color: rgba(242,106,10,.4); }
+.faq-item[open] { border-color: var(--rf-orange); box-shadow: 0 14px 34px rgba(242,106,10,.12); background: #FFFCFA; }
+.faq-item summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 20px 22px; font: 600 1.02rem/1.4 var(--rf-display); letter-spacing: -.01em; color: var(--rf-ink);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:focus-visible { outline: 2px solid var(--rf-orange); outline-offset: 2px; border-radius: 16px; }
+.faq-item summary b { flex-shrink: 0; position: relative; width: 28px; height: 28px; border-radius: 50%; background: #F1F3F8; transition: background .25s ease, transform .25s ease; }
+.faq-item summary b::before, .faq-item summary b::after { content: ""; position: absolute; left: 50%; top: 50%; width: 11px; height: 2px; margin: -1px 0 0 -5.5px; background: #475569; border-radius: 2px; transition: transform .25s ease, background .25s ease; }
+.faq-item summary b::after { transform: rotate(90deg); }
+.faq-item[open] summary b { background: var(--rf-orange); }
+.faq-item[open] summary b::before, .faq-item[open] summary b::after { background: #fff; }
+.faq-item[open] summary b::after { transform: rotate(0deg); }
+.faq-item p { margin: 0; padding: 0 22px 22px; color: var(--rf-body); font: 400 .98rem/1.75 var(--rf-sans); max-width: 70ch; }
+@media (max-width: 600px) { .faq-sec { padding: 64px 0; } .faq-wrap { padding: 0 20px; } .faq-item summary { padding: 16px 16px; font-size: .96rem; } .faq-item p { padding: 0 16px 18px; } }
+
+/* Performance: pause always-on decorative loops on small screens / reduced-motion
+   (transform-only animations stay on desktop, where they are cheap) */
+@media (max-width: 768px), (prefers-reduced-motion: reduce) {
+  .app-root .hero-main-card, .app-root .hero-floating-badge, .app-root .badge-dot { animation: none !important; }
+}
+/* Skip painting off-screen sections until needed */
+.app-root .faq-sec, .app-root .ifooter { content-visibility: auto; contain-intrinsic-size: auto 600px; }
+
+/* Accessibility: <main> and in-page anchor targets are focused programmatically after navigation
+   (so screen readers start at the new content). They are not interactive, so no focus ring. */
+.app-root main:focus, .app-root [tabindex="-1"]:focus { outline: none; }

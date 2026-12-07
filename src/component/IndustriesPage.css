@@ -1,0 +1,33 @@
+/* Auto-split from App.css — rules used only by the industries page/section.
+   Generated during code cleanup; see global.css for shared rules. */
+
+.subpage-section-subtitle {
+  color:  #0a1929;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family:  #0a1929;
+  margin-bottom: 12px;
+}
+
+.subpage-clients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.subpage-client-badge {
+  background: var(--bg-card-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 768px) {
+.challenges-grid > div {
+    padding: 20px 16px !important;
+  }
+}

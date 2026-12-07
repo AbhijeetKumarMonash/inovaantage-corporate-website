@@ -1,0 +1,141 @@
+/* Auto-split from App.css — rules used only by the about page/section.
+   Generated during code cleanup; see global.css for shared rules. */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.value-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-cyan);
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+}
+
+.value-icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.certs-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cert-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.cert-icon {
+  font-size: 2rem;
+}
+
+.cert-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.cert-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.page-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero-sub {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.ceo-vision-card {
+  padding: 32px !important;
+}
+
+@media (max-width: 768px) {
+.ceo-vision-card {
+    padding: 20px 16px !important;
+  }
+
+.ceo-vision-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+}
+
+.value-card {
+  background: #FFFFFF !important;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.value-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1A1A1A !important;
+}
+
+.value-text {
+  font-size: 0.9rem;
+  color: #4A5568 !important;
+  line-height: 1.7;
+}
+
+.page-hero {
+  padding: 140px 0 80px;
+  background: linear-gradient(135deg, #FFF5F0 0%, #FFFFFF 60%, #FFF8F5 100%) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #1A1A1A !important;
+}
+
+/* Deep link target for /about#leadership (footer "Our Leadership"): stop just below the fixed navbar. */
+#leadership { scroll-margin-top: 72px; }

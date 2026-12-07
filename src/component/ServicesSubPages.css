@@ -1,0 +1,33 @@
+/* Auto-split from App.css — rules used only by the services page/section.
+   Generated during code cleanup; see global.css for shared rules. */
+
+@media (max-width: 768px) {
+.ssp-hero-title {
+    font-size: clamp(1.1rem, 5vw, 2.2rem) !important;
+    word-break: break-word !important;
+    line-height: 1.2 !important;
+  }
+
+.ssp-hero-tagline {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+  }
+
+.ssp-hero-badge {
+    font-size: 0.78rem !important;
+  }
+
+.ssp-cap-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+.ssp-overview-card {
+    padding: 18px 16px !important;
+  }
+
+.cap-readmore {
+    font-size: 0.82rem !important;
+    padding: 8px 16px !important;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "short_name": "Inovaantage",
+  "name": "Inovaantage | GIS & Utility Network Migration",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "192x162"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}

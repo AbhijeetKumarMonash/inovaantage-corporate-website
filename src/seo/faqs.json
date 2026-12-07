@@ -1,0 +1,208 @@
+{
+ "home": [
+  {
+   "q": "What does Inovaantage do?",
+   "a": "Inovaantage provides IT and geospatial solutions for utilities, telecom and infrastructure sectors worldwide. Its work covers GIS and utility network migration, geospatial data management, SCADA and ADMS integration, OSS/BSS, workforce and field force management, and managed cloud and DevOps services."
+  },
+  {
+   "q": "What is rUNr® and what does it migrate?",
+   "a": "rUNr® is Inovaantage's proprietary platform for automating the migration of legacy Esri Geometric Network and non-standard utility datasets into the Esri Utility Network. Inovaantage reports 99.99% migration accuracy and a 70–90% reduction in migration timelines."
+  },
+  {
+   "q": "Which industries does Inovaantage serve?",
+   "a": "Inovaantage serves utilities (electricity, water and gas), telecom, infrastructure, logistics and transport, and Oil & Gas organisations."
+  },
+  {
+   "q": "Is Inovaantage an Esri partner, and is it certified?",
+   "a": "Inovaantage is an authorized Esri GIS solutions partner. It is ISO 27001 certified for information security management and GDPR compliant."
+  },
+  {
+   "q": "Where does Inovaantage operate?",
+   "a": "Inovaantage has a global presence across the UK, USA, Australia, Malaysia, Singapore, the Philippines and India, delivering services to clients in more than 10 countries."
+  },
+  {
+   "q": "How do I request a demo or consultation?",
+   "a": "Use the Contact page to send a project enquiry, or email info@inovaantage.com or call +1 720 263 9280. The team will respond to arrange a product demo or consultation."
+  }
+ ],
+ "product-runr": [
+  {
+   "q": "What is rUNr®?",
+   "a": "rUNr® is Inovaantage's proprietary, enterprise-grade GIS data migration and transformation platform. It automates the migration of legacy Esri Geometric Network and non-standard utility datasets into the Esri Utility Network."
+  },
+  {
+   "q": "What kinds of migrations does rUNr® support?",
+   "a": "Beyond Geometric Network to Utility Network migration, rUNr® has proven variants for GE Smallworld upgrades, cross-version GIS upgrades, migration from proprietary platforms, and consolidation of fragmented GIS systems."
+  },
+  {
+   "q": "How accurate is rUNr®, and does migration disrupt operations?",
+   "a": "Inovaantage reports 99.99% migration accuracy. rUNr® supports repeatable dry runs, automated validation, exception management, and parallel-run and controlled-cutover strategies so business-as-usual operations can continue during migration."
+  },
+  {
+   "q": "Who is rUNr® for?",
+   "a": "Electricity, gas, water and telecom utilities migrating to the Esri Utility Network, organisations with large or poor-quality legacy GIS data, and regulated asset owners who need auditability and assurance."
+  }
+ ],
+ "product-conduitpro": [
+  {
+   "q": "What is ConduitPro®?",
+   "a": "ConduitPro® is Inovaantage's purpose-built, enterprise-grade conduit and duct network management platform, designed for accurate and scalable conduit data within the Esri Utility Network."
+  },
+  {
+   "q": "Does ConduitPro® work with Esri ArcGIS and the Utility Network?",
+   "a": "Yes. ConduitPro® is built natively on Esri technology and is engineered for the Utility Network data model, working with Utility Network upgrades, ArcGIS Pro and enterprise workflows without data duplication."
+  },
+  {
+   "q": "How does ConduitPro® work with rUNr®?",
+   "a": "ConduitPro® works with rUNr® to transition legacy conduit data into Utility Network-compliant structures, so utilities can migrate, govern and operationalise conduit data."
+  },
+  {
+   "q": "Who uses ConduitPro®?",
+   "a": "Telecom operators managing fibre, duct and conduit infrastructure, utilities with complex underground asset networks, and organisations migrating from Geometric Network to Utility Network."
+  }
+ ],
+ "product-fueerza": [
+  {
+   "q": "What is Fueerza?",
+   "a": "Fueerza is Inovaantage's Field Force Management System. It lets organisations plan, track and optimise mobile field activities in real time."
+  },
+  {
+   "q": "Does Fueerza work offline?",
+   "a": "Yes. Field teams use Fueerza on mobile devices with offline support, so work continues in remote or connectivity-limited areas."
+  },
+  {
+   "q": "What can Fueerza track and capture?",
+   "a": "Fueerza provides GPS-enabled tracking and status updates, task scheduling and dispatch, and field data capture including forms, images, signatures and notes, with reporting and analytics."
+  },
+  {
+   "q": "Who is Fueerza for?",
+   "a": "Utilities with large field workforces, telecoms with installation and maintenance teams, and infrastructure operators coordinating multi-site field operations."
+  }
+ ],
+ "product-electricity": [
+  {
+   "q": "What is the Inovaantage SLD platform?",
+   "a": "It is an electrical schematic platform for creating, managing and visualising Single Line Diagrams (SLDs) with precision and full compatibility with any GIS system."
+  },
+  {
+   "q": "Does the SLD platform integrate with GIS?",
+   "a": "Yes. SLDs are synchronised with GIS platforms so spatial data and electrical schematics stay aligned, reducing discrepancies between network diagrams and geospatial data."
+  },
+  {
+   "q": "Can the SLD platform be deployed on-premises or in the cloud?",
+   "a": "Yes. It can be deployed on-premises or in the cloud, with customisable templates and workflows to match internal processes and reporting requirements."
+  }
+ ],
+ "product-energize": [
+  {
+   "q": "What is Energize & De-energize?",
+   "a": "Energize & De-energize is Inovaantage's GIS-based Outage Management System (OMS) for electrical distribution utilities, helping them monitor, manage and restore outages."
+  },
+  {
+   "q": "How does it detect outages and support restoration?",
+   "a": "It uses smart sensor integration and SCADA connectivity for outage detection and notifications, analyses fault conditions to determine switching strategies, and supports crew dispatch using real-time GIS data."
+  },
+  {
+   "q": "Who is Energize & De-energize for?",
+   "a": "Electrical distribution utilities that need real-time outage management and safe, compliant network switching."
+  }
+ ],
+ "product-ungrid": [
+  {
+   "q": "What is Ungrid?",
+   "a": "Ungrid is Inovaantage's grid intelligence platform. It unifies network datasets, from GIS and SCADA to smart meters and field systems, into a single operational picture."
+  },
+  {
+   "q": "Which data sources can Ungrid unify?",
+   "a": "Ungrid can ingest, normalise and federate data from GIS, SCADA, AMI, OMS and ERP systems into one coherent model."
+  },
+  {
+   "q": "Does Ungrid support predictive analytics and DER?",
+   "a": "Yes. It offers predictive fault detection, load forecasting and asset health scoring using machine learning, plus visibility of distributed energy resources such as solar, storage and EVs."
+  }
+ ],
+ "service-software": [
+  {
+   "q": "What software services does Inovaantage provide?",
+   "a": "Inovaantage designs, builds, secures and modernises enterprise-grade software for mission-critical operations, including tailor-made applications engineered for specific business, operational and regulatory requirements."
+  },
+  {
+   "q": "Who are the software services for?",
+   "a": "Utilities, telecoms and infrastructure-led organisations worldwide that need reliable, scalable software for complex, regulated environments."
+  }
+ ],
+ "service-implementation": [
+  {
+   "q": "What are COTS implementation services?",
+   "a": "They cover the implementation, integration and assurance of Commercial Off-The-Shelf (COTS) platforms used by utilities, telecoms and digital infrastructure operators."
+  },
+  {
+   "q": "Does Inovaantage implement workforce management systems?",
+   "a": "Yes. Inovaantage implements and optimises workforce management (WFM) platforms that support planning, scheduling, dispatch and field operations."
+  }
+ ],
+ "service-geospatial": [
+  {
+   "q": "Can Inovaantage migrate us to ArcGIS Pro and the Utility Network?",
+   "a": "Yes. Inovaantage provides structured, low-risk migration from legacy GIS and Geometric Network to Esri ArcGIS Pro and the Utility Network."
+  },
+  {
+   "q": "Who are the geospatial services for?",
+   "a": "Utilities, telecoms and infrastructure operators that need cloud-first, Utility Network-centric GIS with minimal operational disruption."
+  }
+ ],
+ "service-managed": [
+  {
+   "q": "What do Inovaantage managed services cover?",
+   "a": "Managed services span cloud and DevOps, service desk, data platforms and end-to-end technology ecosystems for mission-critical enterprise platforms."
+  },
+  {
+   "q": "Is 24×7 support available?",
+   "a": "Inovaantage offers managed IT operations with 24×7 support for cloud, DevOps and service desk services."
+  }
+ ],
+ "industry-utility": [
+  {
+   "q": "Which utilities does Inovaantage work with?",
+   "a": "Inovaantage works with electricity, gas and water utilities on SCADA, ADMS, AMI and GIS solutions."
+  },
+  {
+   "q": "What utility solutions does Inovaantage deliver?",
+   "a": "Examples include SCADA and ADMS deployment for grid control, AMI smart metering infrastructure, GIS-based outage management (Energize & De-energize) and ArcGIS Utility Network migration."
+  }
+ ],
+ "industry-telecom": [
+  {
+   "q": "What does Inovaantage deliver for telecom operators?",
+   "a": "OSS/BSS platform implementation and integration, fibre and duct network GIS migration, workforce management for field teams, and network performance analytics and dashboards."
+  },
+  {
+   "q": "How does Inovaantage support fibre network rollouts?",
+   "a": "ConduitPro® provides underground conduit hierarchy management used by telecom operators for fibre (FTTP) network rollouts."
+  }
+ ],
+ "industry-infrastructure": [
+  {
+   "q": "What does Inovaantage offer infrastructure operators?",
+   "a": "GIS and location intelligence, enterprise software, platform implementation and managed services for infrastructure-led organisations."
+  },
+  {
+   "q": "Which Inovaantage platforms suit infrastructure operators?",
+   "a": "Fueerza supports multi-site field operations, and rUNr® and ConduitPro® support Utility Network data migration and governance."
+  }
+ ],
+ "industry-oilgas": [
+  {
+   "q": "What does Inovaantage do for Oil & Gas organisations?",
+   "a": "Inovaantage helps Oil & Gas organisations bridge subsurface science, spatial data and modern technology, transforming complex E&P information into structured, automated and scalable spatial data environments."
+  },
+  {
+   "q": "Which E&P workflows does Inovaantage understand?",
+   "a": "Seismic interpretation, well and log data, geological modelling, basin analysis and subsurface data management."
+  },
+  {
+   "q": "What disciplines make up an Oil & Gas delivery team?",
+   "a": "Multidisciplinary teams spanning geoscience, GIS, data engineering and software development, with delivery leadership and technical oversight."
+  }
+ ]
+}
